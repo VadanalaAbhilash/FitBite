@@ -36,7 +36,7 @@ function ForgotPassword() {
       const { error } = await supabase.auth.resetPasswordForEmail(
         cleanEmail,
         {
-          redirectTo: `${window.location.origin}/reset-password`,
+          redirectTo: "https://fit-bite-chi.vercel.app/reset-password",
         }
       );
 
